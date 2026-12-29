@@ -12955,3 +12955,61 @@ date,ticker,event,detail
 2026-12-26,USB$A,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
 2026-12-26,USB$H,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
 2026-12-26,VNO$L,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,AHL$D,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,AHL$E,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,AHL$F,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,AMBX,ADD,Newly observed on NASDAQ
+2026-12-29,AMBX,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,ATH$A,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,ATH$B,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,ATH$D,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,ATH$E,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,AXMVV,ADD,Newly observed on NASDAQ
+2026-12-29,BAC$E,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,BAC$L,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,CPAC,REMOVE,No longer in NYSE/Nasdaq/AMEX listed directory
+2026-12-29,EIGQ,ADD,Newly observed on NASDAQ
+2026-12-29,EIGQ,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,EPR$E,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,EQH$A,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,FBLG,REMOVE,No longer in NYSE/Nasdaq/AMEX listed directory
+2026-12-29,FITB$I,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,FLEXV,ADD,Newly observed on NASDAQ
+2026-12-29,GAB$H,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,GGN$B,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,GS$D,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,HOWL,REMOVE,No longer in NYSE/Nasdaq/AMEX listed directory
+2026-12-29,HTCO,REMOVE,No longer in NYSE/Nasdaq/AMEX listed directory
+2026-12-29,HTI,ADD,Newly observed on NASDAQ
+2026-12-29,HTI,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,KBR-V,ADD,Newly observed on NYSE
+2026-12-29,KBR-V,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,MET$E,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,MS$A,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,MS$F,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,MTXL,ADD,Newly observed on NASDAQ
+2026-12-29,NLY$F,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,PULM,REMOVE,No longer in NYSE/Nasdaq/AMEX listed directory
+2026-12-29,RNR$F,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,RNR$G,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,SCE$L,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,SCE$M,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,SCE$N,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,SMTI,REMOVE,No longer in NYSE/Nasdaq/AMEX listed directory
+2026-12-29,STT$G,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,SVAQ,REMOVE,No longer in NYSE/Nasdaq/AMEX listed directory
+2026-12-29,TFC$I,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,TRTN$A,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,TRTN$B,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,TRTN$C,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,TRTN$D,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,TRTN$E,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,TRTN$F,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,TRTN$G,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,TZIC-V,ADD,Newly observed on NYSE
+2026-12-29,TZIC-V,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,UPLD,REMOVE,No longer in NYSE/Nasdaq/AMEX listed directory
+2026-12-29,USB$A,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,USB$H,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,VNO$L,NO_DATA,Active in universe but Yahoo Finance returned no data (possible delisting)
+2026-12-29,VRNS,REMOVE,No longer in NYSE/Nasdaq/AMEX listed directory
